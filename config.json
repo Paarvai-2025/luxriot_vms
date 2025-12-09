@@ -1,0 +1,21 @@
+{
+    "servers": [
+        {
+            "uid": "D9401D35-7AB5-4201-988F-8543DD03C3D7",
+            "host": "127.0.0.1",
+            "port": 8080,
+            "scheme": "http",
+            "username": "admin",
+            "password": "gAAAAABpLrlAch2fO3lRh5Bd-hRQ5r4WoYr-P9kAd9eBK_X4DbedWgQeViBg0LY4hF9ItK3zB5mMQVpNU48aDPBApRZTr39fzA==",
+            "enabled": true,
+            "service_id": 130,
+            "channels": [
+                {
+                    "id": 135,
+                    "title": "lab_cam1",
+                    "enabled": true
+                }
+            ]
+        }
+    ]
+}

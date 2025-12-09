@@ -1,0 +1,34 @@
+{
+    "title": "Python Test Service (dev)",
+    "searchCriteria": [
+        {
+            "name": "Text",
+            "type": 0
+        },
+        {
+            "class": "{D94F3B85-B23D-4413-8CDA-7583682C32F2}",
+            "name": "Tag",
+            "type": 6,
+            "options": [],
+            "members": [
+                {
+                    "class": "{D94F3B85-B23D-4413-8CDA-7583682C32AA}",
+                    "members": [],
+                    "name": "Title",
+                    "options": [
+                        "One",
+                        "Two",
+                        "Three",
+                        "Four",
+                        "Five"
+                    ],
+                    "type": 1
+                }
+            ]
+        },
+        {
+            "name": "Channel",
+            "type": 3
+        }
+    ]
+}

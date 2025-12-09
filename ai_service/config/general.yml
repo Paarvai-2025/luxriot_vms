@@ -1,0 +1,9 @@
+input_mode: "camera"
+camera_id: "camera_7"
+video_path: "input/face_detection.mp4"
+frame_skip: 10  
+video_export: false
+face_csv_export: true
+human_csv_export: true
+store_face: true
+vehicle_conf_threshold: 0.50  
